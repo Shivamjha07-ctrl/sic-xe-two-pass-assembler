@@ -1,0 +1,9 @@
+build/
+bin/
+*.o
+*.exe
+*.obj
+*.lst
+*.int
+.DS_Store
+.vscode/
